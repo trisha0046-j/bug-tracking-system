@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bug Tracking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🐞 Bug Tracking System</h1>
+
+<div class="form-container">
+    <input type="text" id="title" placeholder="Bug Title">
+    <textarea id="description" placeholder="Bug Description"></textarea>
+
+    <select id="severity">
+        <option value="">Select Severity</option>
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+    </select>
+
+    <select id="status">
+        <option>Open</option>
+        <option>In Progress</option>
+        <option>Fixed</option>
+    </select>
+
+    <button onclick="addBug()">Report Bug</button>
+</div>
+
+<h2>📋 Reported Bugs</h2>
+<div id="bugList"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
